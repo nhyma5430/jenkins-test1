@@ -4,7 +4,9 @@ pipeline {
     stages {
         stage('docker build') {
             steps {
-                sh 'docker build -t my-image:latest .'
+                dir ('my-app') {
+                    sh 'docker build -t my-image:latest .'
+                }
             }
         }
     }
