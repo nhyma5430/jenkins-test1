@@ -2,10 +2,9 @@ pipeline {
     agent any
 
     stages {
-        stage('Hello') {
+        stage('docker build') {
             steps {
-                echo 'Hello World'
-                sh 'ls -l'
+                sh 'docker build -t my-image:latest .'
             }
         }
     }
