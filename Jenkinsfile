@@ -11,7 +11,9 @@ pipeline {
 
         stage('docker build') {
             steps {
+                dir('my-app') {
                 sh 'docker build -t ${IMAGE_NAME}:${IMAGE_TAG} .'
+                }
             }
         }
         stage('docker login+push') {
