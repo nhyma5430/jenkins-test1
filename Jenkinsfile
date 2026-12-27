@@ -8,7 +8,11 @@ pipeline {
 
     stages {
 
-
+        stage('cleaning workspace') {
+            steps {
+                cleanWs()
+            }
+        }
         stage('docker build') {
             steps {
                 dir('my-app') {
