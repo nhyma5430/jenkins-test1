@@ -2,3 +2,5 @@
 
 this is first test
 SECOND TEST
+
+readme added 
